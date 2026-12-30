@@ -1,0 +1,13 @@
+{
+  "site_title": "Repo Analytics",
+  "owner": "Sarashinaa",
+  "pages_url": "https://sarashinaa.github.io/repo-analytics",
+  "repos": [
+    {
+      "repo": "Sarashinaa/NotDynamicIsland",
+      "slug": "NotDynamicIsland",
+      "display_name": "NotDynamicIsland",
+      "accent": "#0A84FF"
+    }
+  ]
+}
