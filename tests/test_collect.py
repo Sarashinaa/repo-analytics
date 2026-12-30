@@ -346,6 +346,8 @@ class TestSvgAndValidation(unittest.TestCase):
             self.assertNotIn("<script>", svg)
             self.assertNotIn("<img ", svg)
             self.assertIn("&lt;script&gt;", svg)
+            for slop in ("Zero double-counting", "Auto-updated daily", "Tracking since", "✦"):
+                self.assertNotIn(slop, svg)
             # Strict XML parse must succeed with zero errors
             root = ET.fromstring(svg)
             self.assertTrue(root.tag.endswith("svg"))
@@ -355,7 +357,7 @@ class TestSvgAndValidation(unittest.TestCase):
         empty_doc = merger.merge_all(None, _make_payload([]), "2026-12-01T00:00:00Z", SAMPLE_CFG)
         svg0 = svg_card.render_svg_card(empty_doc, theme="dark")
         ET.fromstring(svg0)
-        self.assertIn("Collecting initial traffic snapshot", svg0)
+        self.assertIn("No traffic data yet", svg0)
 
         # 1 day with count > 0
         one_doc = merger.merge_all(

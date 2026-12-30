@@ -2,8 +2,8 @@ name: Collect Lifetime Traffic & Deploy Dashboard
 
 on:
   schedule:
-    # Runs once daily at 00:30 UTC (never triggers on pull_request)
-    - cron: "30 0 * * *"
+    # Runs twice daily at 00:30 & 12:30 UTC (07:30 & 19:30 WIB), never on pull_request
+    - cron: "30 0,12 * * *"
   workflow_dispatch:
 
 concurrency:
@@ -55,6 +55,9 @@ jobs:
     name: Deploy to GitHub Pages
     needs: collect
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     permissions:
       pages: write
       id-token: write
