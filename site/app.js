@@ -844,27 +844,33 @@ function renderReleases(doc) {
     tr.appendChild(tdPub);
 
     const assetEntries = Object.entries(rel.assets || {});
-    const assetText = assetEntries.length
-      ? assetEntries.map(([name, count]) => `${name} ${formatInt(count)}`).join("  ·  ")
-      : "—";
-    const tdAssets = el("td", "assets-cell", assetText);
+    const tdAssets = el("td", "assets-cell");
     tdAssets.dataset.label = "Assets";
+    if (!assetEntries.length) {
+      tdAssets.textContent = "—";
+    } else {
+      const list = el("div", "asset-list");
+      for (const [name, count] of assetEntries) {
+        const line = el("div", "asset-line");
+        line.appendChild(el("span", "", name));
+        line.appendChild(el("span", "asset-count", formatInt(count)));
+        list.appendChild(line);
+      }
+      tdAssets.appendChild(list);
+    }
     tr.appendChild(tdAssets);
 
     const dl = Number(rel.total_downloads) || 0;
-    const tdDl = el("td", "num bar-cell");
+    const tdDl = el("td", "num dl-cell");
     tdDl.dataset.label = "Downloads";
+    tdDl.appendChild(el("span", "", formatInt(dl)));
+    const track = el("span", "dl-track");
+    track.setAttribute("aria-hidden", "true");
+    const fill = el("span", "dl-fill");
     const pct = maxDl > 0 ? Math.max(dl > 0 ? 3 : 0, (dl / maxDl) * 100) : 0;
-    const wash = el("span", "bar-wash");
-    wash.style.left = "auto";
-    wash.style.right = "0";
-    wash.style.width = `${pct.toFixed(1)}%`;
-    wash.setAttribute("aria-hidden", "true");
-    tdDl.appendChild(wash);
-    const valSpan = el("span", "cell-primary mono", formatInt(dl));
-    valSpan.style.position = "relative";
-    valSpan.style.zIndex = "1";
-    tdDl.appendChild(valSpan);
+    fill.style.width = `${pct.toFixed(1)}%`;
+    track.appendChild(fill);
+    tdDl.appendChild(track);
     tr.appendChild(tdDl);
 
     els.releasesBody.appendChild(tr);

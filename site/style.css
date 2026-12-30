@@ -158,6 +158,10 @@ html, body {
   text-rendering: optimizeLegibility;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -722,6 +726,9 @@ a:focus-visible {
 
 .bar-cell {
   position: relative;
+}
+
+.ledger-table:not(.releases-table) .bar-cell {
   width: 100%;
 }
 
@@ -731,15 +738,17 @@ a:focus-visible {
   display: flex;
   align-items: baseline;
   gap: 8px;
-  padding: 3px 8px;
+  padding: 2px 0;
   min-width: 0;
 }
 
 .bar-wash {
   position: absolute;
-  inset: 3px auto 3px 0;
-  border-radius: 5px;
-  background: var(--row-bar);
+  left: 0;
+  bottom: -1px;
+  height: 1.5px;
+  background: var(--accent);
+  opacity: 0.45;
   pointer-events: none;
 }
 
@@ -770,11 +779,59 @@ a:focus-visible {
   white-space: nowrap;
 }
 
-.assets-cell {
+.releases-table .assets-cell {
+  width: 100%;
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.78rem;
   color: var(--ink-2);
-  line-height: 1.5;
+}
+
+.asset-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.asset-line {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.asset-count {
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.releases-table .dl-cell {
+  position: relative;
+  text-align: right;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  padding-left: 24px;
+  min-width: 112px;
+}
+
+.dl-track {
+  position: absolute;
+  left: 24px;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--hairline);
+}
+
+.dl-fill {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background: var(--accent);
+  opacity: 0.72;
 }
 
 .tag-link {
