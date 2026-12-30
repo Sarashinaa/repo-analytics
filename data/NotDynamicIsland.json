@@ -1,0 +1,536 @@
+{
+  "schema_version": 1,
+  "repo": "Sarashinaa/NotDynamicIsland",
+  "slug": "NotDynamicIsland",
+  "display_name": "NotDynamicIsland",
+  "accent": "#0A84FF",
+  "updated_at_utc": "2026-12-30T13:06:03Z",
+  "summary": {
+    "lifetime_views": 549,
+    "lifetime_views_daily_uniques": 251,
+    "lifetime_clones": 98,
+    "lifetime_clones_daily_uniques": 61,
+    "lifetime_release_downloads": 316,
+    "last_14d_views": 532,
+    "last_14d_views_daily_uniques": 244,
+    "last_14d_clones": 81,
+    "last_14d_clones_daily_uniques": 49,
+    "last_30d_views": 549,
+    "last_30d_clones": 98,
+    "latest_14d_api_views_uniques": 234,
+    "latest_14d_api_clones_uniques": 60,
+    "stars": 9,
+    "forks": 3,
+    "open_issues": 0,
+    "watchers": 1,
+    "tracking_since": "2026-12-16",
+    "latest_date": "2026-12-30",
+    "days_with_data": 15,
+    "total_days_tracked": 15,
+    "latest_release_tag": "v3.1.2"
+  },
+  "views_daily": {
+    "2026-12-16": {
+      "count": 17,
+      "uniques": 7
+    },
+    "2026-12-17": {
+      "count": 16,
+      "uniques": 7
+    },
+    "2026-12-18": {
+      "count": 17,
+      "uniques": 5
+    },
+    "2026-12-19": {
+      "count": 43,
+      "uniques": 11
+    },
+    "2026-12-20": {
+      "count": 42,
+      "uniques": 17
+    },
+    "2026-12-21": {
+      "count": 42,
+      "uniques": 21
+    },
+    "2026-12-22": {
+      "count": 27,
+      "uniques": 15
+    },
+    "2026-12-23": {
+      "count": 33,
+      "uniques": 12
+    },
+    "2026-12-24": {
+      "count": 39,
+      "uniques": 17
+    },
+    "2026-12-25": {
+      "count": 43,
+      "uniques": 21
+    },
+    "2026-12-26": {
+      "count": 34,
+      "uniques": 22
+    },
+    "2026-12-27": {
+      "count": 70,
+      "uniques": 34
+    },
+    "2026-12-28": {
+      "count": 67,
+      "uniques": 40
+    },
+    "2026-12-29": {
+      "count": 59,
+      "uniques": 22
+    }
+  },
+  "clones_daily": {
+    "2026-12-16": {
+      "count": 17,
+      "uniques": 12
+    },
+    "2026-12-17": {
+      "count": 9,
+      "uniques": 4
+    },
+    "2026-12-18": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-12-19": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-12-20": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-21": {
+      "count": 5,
+      "uniques": 5
+    },
+    "2026-12-22": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-12-23": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-24": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-25": {
+      "count": 5,
+      "uniques": 5
+    },
+    "2026-12-26": {
+      "count": 3,
+      "uniques": 3
+    },
+    "2026-12-27": {
+      "count": 6,
+      "uniques": 6
+    },
+    "2026-12-28": {
+      "count": 4,
+      "uniques": 3
+    },
+    "2026-12-29": {
+      "count": 40,
+      "uniques": 14
+    }
+  },
+  "snapshots": {
+    "2026-12-30": {
+      "stars": 9,
+      "forks": 3,
+      "open_issues": 0,
+      "watchers": 1,
+      "total_release_downloads": 316
+    }
+  },
+  "releases": {
+    "v3.1.2": {
+      "name": "v3.1.2 - Multilingual AI Assistant & Complete Groq Replies",
+      "published_at": "2026-12-29T14:21:50Z",
+      "html_url": "https://github.com/Sarashinaa/NotDynamicIsland/releases/tag/v3.1.2",
+      "prerelease": false,
+      "assets": {
+        "NotDynamicIsland-windows-x64.zip": 5,
+        "not_dynamic_island.exe": 17
+      },
+      "total_downloads": 22
+    },
+    "v3.1.1": {
+      "name": "v3.1.1 - Animation Responsiveness & Lower Background Overhead",
+      "published_at": "2026-12-29T10:30:36Z",
+      "html_url": "https://github.com/Sarashinaa/NotDynamicIsland/releases/tag/v3.1.1",
+      "prerelease": false,
+      "assets": {
+        "NotDynamicIsland-windows-x64.zip": 3,
+        "not_dynamic_island.exe": 4
+      },
+      "total_downloads": 7
+    },
+    "v3.1.0": {
+      "name": "v3.1.0 - Inline Pin Weather City UI & Non-Destructive Geocoding",
+      "published_at": "2026-12-29T08:43:24Z",
+      "html_url": "https://github.com/Sarashinaa/NotDynamicIsland/releases/tag/v3.1.0",
+      "prerelease": false,
+      "assets": {
+        "NotDynamicIsland-windows-x64.zip": 2,
+        "not_dynamic_island.exe": 4
+      },
+      "total_downloads": 6
+    },
+    "v3.0.2": {
+      "name": "v3.0.2 - Liquid Glass In-Island Updater Card & Live Progress Bar",
+      "published_at": "2026-12-29T08:10:15Z",
+      "html_url": "https://github.com/Sarashinaa/NotDynamicIsland/releases/tag/v3.0.2",
+      "prerelease": false,
+      "assets": {
+        "NotDynamicIsland-windows-x64.zip": 1,
+        "not_dynamic_island.exe": 1
+      },
+      "total_downloads": 2
+    },
+    "v3.0.1": {
+      "name": "v3.0.1 - Energy Saver Backdrop Fix, Smart Dock Auto-Hide, Touch Keyboard & UX Polish",
+      "published_at": "2026-12-29T07:26:23Z",
+      "html_url": "https://github.com/Sarashinaa/NotDynamicIsland/releases/tag/v3.0.1",
+      "prerelease": false,
+      "assets": {
+        "NotDynamicIsland-windows-x64.zip": 1,
+        "not_dynamic_island.exe": 2
+      },
+      "total_downloads": 3
+    },
+    "v3.0": {
+      "name": "v3.0 - Native GPU Blur, Liquid Glass Dock & Live Resting Lyrics",
+      "published_at": "2026-12-12T09:38:04Z",
+      "html_url": "https://github.com/Sarashinaa/NotDynamicIsland/releases/tag/v3.0",
+      "prerelease": false,
+      "assets": {
+        "NotDynamicIsland-windows-x64.zip": 49,
+        "not_dynamic_island.exe": 141
+      },
+      "total_downloads": 190
+    },
+    "v2.1": {
+      "name": "v2.1 - Snipping Tool Markup Click, AI Music Playback & Assistant Status UX",
+      "published_at": "2026-11-27T07:13:15Z",
+      "html_url": "https://github.com/Sarashinaa/NotDynamicIsland/releases/tag/v2.1",
+      "prerelease": false,
+      "assets": {
+        "NotDynamicIsland-windows-x64.zip": 24,
+        "not_dynamic_island.exe": 44
+      },
+      "total_downloads": 68
+    },
+    "v2.0": {
+      "name": "v2.0 - Optical Lens Diffusion, Adaptive Contrast & Full Feature Suite",
+      "published_at": "2026-11-12T07:32:37Z",
+      "html_url": "https://github.com/Sarashinaa/NotDynamicIsland/releases/tag/v2.0",
+      "prerelease": false,
+      "assets": {
+        "NotDynamicIsland-windows-x64.zip": 1,
+        "not_dynamic_island.exe": 1
+      },
+      "total_downloads": 2
+    },
+    "v1.1": {
+      "name": "v1.1 - Liquid Glass, Fluent Menu & Performance Overhaul",
+      "published_at": "2026-11-10T11:28:38Z",
+      "html_url": "https://github.com/Sarashinaa/NotDynamicIsland/releases/tag/v1.1",
+      "prerelease": false,
+      "assets": {
+        "NotDynamicIsland-v1.1-windows-x64.zip": 4,
+        "NotDynamicIsland-windows-x64.zip": 3,
+        "not_dynamic_island.exe": 3
+      },
+      "total_downloads": 10
+    },
+    "v1.0.0": {
+      "name": "v1.0.0",
+      "published_at": "2026-10-30T20:59:14Z",
+      "html_url": "https://github.com/Sarashinaa/NotDynamicIsland/releases/tag/v1.0.0",
+      "prerelease": false,
+      "assets": {
+        "NotDynamicIsland-windows-x64.zip": 3,
+        "not_dynamic_island.exe": 3
+      },
+      "total_downloads": 6
+    }
+  },
+  "latest_referrers": [
+    {
+      "referrer": "Google",
+      "count": 214,
+      "uniques": 160
+    },
+    {
+      "referrer": "github.com",
+      "count": 16,
+      "uniques": 8
+    },
+    {
+      "referrer": "search.brave.com",
+      "count": 13,
+      "uniques": 13
+    },
+    {
+      "referrer": "Bing",
+      "count": 3,
+      "uniques": 3
+    },
+    {
+      "referrer": "l.instagram.com",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "referrer": "l.meta.ai",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "referrer": "rohansugate.github.io",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
+  "referrers_archive": {
+    "Google": {
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 214,
+      "peak_14d_uniques": 160,
+      "latest_14d_count": 214,
+      "latest_14d_uniques": 160
+    },
+    "github.com": {
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 16,
+      "peak_14d_uniques": 8,
+      "latest_14d_count": 16,
+      "latest_14d_uniques": 8
+    },
+    "search.brave.com": {
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 13,
+      "peak_14d_uniques": 13,
+      "latest_14d_count": 13,
+      "latest_14d_uniques": 13
+    },
+    "Bing": {
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 3,
+      "peak_14d_uniques": 3,
+      "latest_14d_count": 3,
+      "latest_14d_uniques": 3
+    },
+    "l.instagram.com": {
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 1,
+      "peak_14d_uniques": 1,
+      "latest_14d_count": 1,
+      "latest_14d_uniques": 1
+    },
+    "l.meta.ai": {
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 1,
+      "peak_14d_uniques": 1,
+      "latest_14d_count": 1,
+      "latest_14d_uniques": 1
+    },
+    "rohansugate.github.io": {
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 1,
+      "peak_14d_uniques": 1,
+      "latest_14d_count": 1,
+      "latest_14d_uniques": 1
+    }
+  },
+  "latest_paths": [
+    {
+      "path": "/Sarashinaa/NotDynamicIsland",
+      "title": "Overview",
+      "count": 360,
+      "uniques": 228
+    },
+    {
+      "path": "/Sarashinaa/NotDynamicIsland/releases/tag/v3.0",
+      "title": "/releases/tag/v3.0",
+      "count": 99,
+      "uniques": 76
+    },
+    {
+      "path": "/Sarashinaa/NotDynamicIsland/releases",
+      "title": "/releases",
+      "count": 23,
+      "uniques": 15
+    },
+    {
+      "path": "/Sarashinaa/NotDynamicIsland/activity",
+      "title": "/activity",
+      "count": 10,
+      "uniques": 7
+    },
+    {
+      "path": "/Sarashinaa/NotDynamicIsland/graphs/traffic",
+      "title": "/graphs/traffic",
+      "count": 9,
+      "uniques": 1
+    },
+    {
+      "path": "/Sarashinaa/NotDynamicIsland/blob/main/assets/showcase.gif",
+      "title": "/blob/main/assets/showcase.gif",
+      "count": 7,
+      "uniques": 4
+    },
+    {
+      "path": "/Sarashinaa/NotDynamicIsland/tree/main/assets",
+      "title": "/tree/main/assets",
+      "count": 6,
+      "uniques": 5
+    },
+    {
+      "path": "/Sarashinaa/NotDynamicIsland/issues",
+      "title": "/issues",
+      "count": 4,
+      "uniques": 4
+    },
+    {
+      "path": "/Sarashinaa/NotDynamicIsland/pulse",
+      "title": "/pulse",
+      "count": 4,
+      "uniques": 2
+    },
+    {
+      "path": "/Sarashinaa/NotDynamicIsland/releases/tag/v3.0.1",
+      "title": "/releases/tag/v3.0.1",
+      "count": 3,
+      "uniques": 2
+    }
+  ],
+  "paths_archive": {
+    "/Sarashinaa/NotDynamicIsland": {
+      "title": "Overview",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 360,
+      "peak_14d_uniques": 228,
+      "latest_14d_count": 360,
+      "latest_14d_uniques": 228
+    },
+    "/Sarashinaa/NotDynamicIsland/releases/tag/v3.0": {
+      "title": "/releases/tag/v3.0",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 99,
+      "peak_14d_uniques": 76,
+      "latest_14d_count": 99,
+      "latest_14d_uniques": 76
+    },
+    "/Sarashinaa/NotDynamicIsland/releases": {
+      "title": "/releases",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 23,
+      "peak_14d_uniques": 15,
+      "latest_14d_count": 23,
+      "latest_14d_uniques": 15
+    },
+    "/Sarashinaa/NotDynamicIsland/activity": {
+      "title": "/activity",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 10,
+      "peak_14d_uniques": 7,
+      "latest_14d_count": 10,
+      "latest_14d_uniques": 7
+    },
+    "/Sarashinaa/NotDynamicIsland/graphs/traffic": {
+      "title": "/graphs/traffic",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 9,
+      "peak_14d_uniques": 1,
+      "latest_14d_count": 9,
+      "latest_14d_uniques": 1
+    },
+    "/Sarashinaa/NotDynamicIsland/blob/main/assets/showcase.gif": {
+      "title": "/blob/main/assets/showcase.gif",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 7,
+      "peak_14d_uniques": 4,
+      "latest_14d_count": 7,
+      "latest_14d_uniques": 4
+    },
+    "/Sarashinaa/NotDynamicIsland/tree/main/assets": {
+      "title": "/tree/main/assets",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 6,
+      "peak_14d_uniques": 5,
+      "latest_14d_count": 6,
+      "latest_14d_uniques": 5
+    },
+    "/Sarashinaa/NotDynamicIsland/issues": {
+      "title": "/issues",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 4,
+      "peak_14d_uniques": 4,
+      "latest_14d_count": 4,
+      "latest_14d_uniques": 4
+    },
+    "/Sarashinaa/NotDynamicIsland/pulse": {
+      "title": "/pulse",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 4,
+      "peak_14d_uniques": 2,
+      "latest_14d_count": 4,
+      "latest_14d_uniques": 2
+    },
+    "/Sarashinaa/NotDynamicIsland/releases/tag/v3.0.1": {
+      "title": "/releases/tag/v3.0.1",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "days_seen": 1,
+      "peak_14d_count": 3,
+      "peak_14d_uniques": 2,
+      "latest_14d_count": 3,
+      "latest_14d_uniques": 2
+    }
+  }
+}
